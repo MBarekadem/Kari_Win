@@ -1,0 +1,4 @@
+1) Lancer MongoDB
+2) cd server && npm install && npm run seed && npm start
+3) Autre terminal : cd client && npm install && npm run dev
+Connexion : karim@transmove.tn / demo1234
